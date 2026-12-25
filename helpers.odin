@@ -1,6 +1,6 @@
 package calc
 
-import os "core:os/old"
+import "core:os"
 import "core:log"
 import "core:fmt"
 import "core:strings"
